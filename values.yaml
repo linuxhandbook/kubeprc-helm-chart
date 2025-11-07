@@ -1,0 +1,13 @@
+replicaCount: 1
+
+image:
+  repository: <ORG_NAME>/kubeprc
+  tag: v1.0.0
+  pullPolicy: Always
+
+args:
+  namespace: default
+  threshold: 2
+
+podLabels:
+  app: checker

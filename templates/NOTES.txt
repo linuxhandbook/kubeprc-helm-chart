@@ -1,0 +1,9 @@
+# Kubernetes Deployment
+
+Congratulations! Your Kubernetes application has been successfully deployed.
+
+## Accessing the Application
+
+To verify that the Kubernetes application has started, run the following command:
+
+kubectl --namespace=default get pods -l "app={{ .Values.podLabels.app }}"
